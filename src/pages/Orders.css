@@ -1,0 +1,67 @@
+.orders-page {
+  padding: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.orders-page h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.orders-empty {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 1.3rem;
+  color: #555;
+}
+
+.order-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  padding: 20px;
+  margin-bottom: 20px;
+  transition: transform 0.2s;
+}
+
+.order-card:hover {
+  transform: scale(1.01);
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.order-items {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.order-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #f9f9f9;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.order-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.order-item h4 {
+  margin: 0 0 5px 0;
+}
+
+.order-item p {
+  margin: 2px 0;
+}

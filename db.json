@@ -1,0 +1,482 @@
+{
+  "users": [
+    {
+      "id": "5bde",
+      "username": "ajith",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "0523",
+      "username": "hiko",
+      "password": "456123",
+      "role": "user"
+    },
+    {
+      "id": "af6b",
+      "username": "aji",
+      "password": "1234569",
+      "role": "user"
+    },
+    {
+      "id": "e0f3",
+      "username": "dominic",
+      "password": "dominic1212",
+      "role": "user"
+    },
+    {
+      "id": "c86b",
+      "username": "aj",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "930f",
+      "username": "ajj",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "37aa",
+      "username": "huser",
+      "password": "987654",
+      "role": "user"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Air Zoom Flex",
+      "price": 4999,
+      "category": "Men",
+      "brand": "Nike",
+      "image": "https://tse2.mm.bing.net/th/id/OIP.dkNIBHREUcMn0H5fJQivNgHaEK",
+      "description": "Premium men running shoes"
+    },
+    {
+      "id": "2",
+      "name": "Velocity Rider",
+      "price": 3299,
+      "category": "Men",
+      "brand": "Puma",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.JscqX5h0pOswuj7oZL96BwHaHa",
+      "description": "Lightweight men runners"
+    },
+    {
+      "id": "3",
+      "name": "Street Pro",
+      "price": 3499,
+      "category": "Men",
+      "brand": "Adidas",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.8bMTX5Ib1xSRF6IWV871sgHaHT",
+      "description": "Street style shoes"
+    },
+    {
+      "id": "4",
+      "name": "Balance Max",
+      "price": 3799,
+      "category": "Men",
+      "brand": "New Balance",
+      "image": "https://tse4.mm.bing.net/th/id/OIP.i7CqTDZmATgQYe-4nQl5mwHaE8",
+      "description": "Comfort running shoes"
+    },
+    {
+      "id": "5",
+      "name": "Cloud Step",
+      "price": 2899,
+      "category": "Women",
+      "brand": "Adidas",
+      "image": "https://images.prodirectsport.com/ProductImages/Main/281127_Main_Thumb_1372500.jpg",
+      "description": "Women sneakers"
+    },
+    {
+      "id": "6",
+      "name": "Flex Grace",
+      "price": 2599,
+      "category": "Women",
+      "brand": "Reebok",
+      "image": "https://tse2.mm.bing.net/th/id/OIP.VvK_t8Ub7nR0qVJkFi3I2QHaFj",
+      "description": "Soft sole shoes"
+    },
+    {
+      "id": "7",
+      "name": "Urban Chic",
+      "price": 3199,
+      "category": "Women",
+      "brand": "Nike",
+      "image": "https://tse4.mm.bing.net/th/id/OIP.TPiKfN6I5puBFqXg7WjSywHaE7?pid=Api&P=0&h=180",
+      "description": "Stylish casual shoes"
+    },
+    {
+      "id": "8",
+      "name": "Mini Runner",
+      "price": 1799,
+      "category": "Kids",
+      "brand": "Nike",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.SoO49lNHexPaR4bkrr482QHaHa",
+      "description": "Kids running shoes"
+    },
+    {
+      "id": "9",
+      "name": "Junior Sprint",
+      "price": 1599,
+      "category": "Kids",
+      "brand": "Puma",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.ZTuEirMXf0N8O8PBdAY9jAHaFj",
+      "description": "Kids daily shoes"
+    },
+    {
+      "id": "10",
+      "name": "Tiny Steps",
+      "price": 1499,
+      "category": "Kids",
+      "brand": "Adidas",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.TqRgd0FAlCJEdKQrIgyqtAHaE8?pid=Api&P=0&h=180",
+      "description": "Comfort kids shoes"
+    },
+    {
+      "id": "11",
+      "name": "Daily Comfort",
+      "price": 2499,
+      "category": "Casual",
+      "brand": "Reebok",
+      "image": "https://tse2.mm.bing.net/th/id/OIP.VvK_t8Ub7nR0qVJkFi3I2QHaFj",
+      "description": "Everyday casual sneakers"
+    },
+    {
+      "id": "12",
+      "name": "Urban Walk",
+      "price": 1999,
+      "category": "Casual",
+      "brand": "Puma",
+      "image": "https://tse3.mm.bing.net/th/id/OIP.V3jgEqiJkgOSskb2dSeU7wHaHa",
+      "description": "Comfort casual shoes"
+    },
+    {
+      "id": "13",
+      "name": "Street Casual",
+      "price": 2299,
+      "category": "Casual",
+      "brand": "Nike",
+      "image": "https://tse2.mm.bing.net/th/id/OIP.GtrkyqrCc4mlUvL_PWZyaQHaFM?pid=Api&P=0&h=180",
+      "description": "Street casual shoes"
+    },
+    {
+      "id": "14",
+      "name": "Eco Runner",
+      "price": 2999,
+      "category": "Running",
+      "brand": "Nike",
+      "image": "https://tse2.mm.bing.net/th/id/OIP.hYnHNL-wvF8JbMAMNPfsUwHaFQ",
+      "description": "Lightweight running shoes"
+    },
+    {
+      "id": "15",
+      "name": "Speed Flex",
+      "price": 3799,
+      "category": "Running",
+      "brand": "New Balance",
+      "image": "https://tse4.mm.bing.net/th/id/OIP.i7CqTDZmATgQYe-4nQl5mwHaE8",
+      "description": "High performance runners"
+    },
+    {
+      "id": "16",
+      "name": "Run Pro",
+      "price": 4199,
+      "category": "Running",
+      "brand": "Adidas",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.8bMTX5Ib1xSRF6IWV871sgHaHT",
+      "description": "Professional running shoes"
+    },
+    {
+      "id": "17",
+      "name": "Power Sprint",
+      "price": 4599,
+      "category": "Sports",
+      "brand": "Nike",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.JscqX5h0pOswuj7oZL96BwHaHa",
+      "description": "Sports performance shoes"
+    },
+    {
+      "id": "18",
+      "name": "Active Pro",
+      "price": 3999,
+      "category": "Sports",
+      "brand": "Puma",
+      "image": "https://tse4.mm.bing.net/th/id/OIF.dtFQnBPZBLyYsaUhxgOkog?pid=Api&P=0&h=180",
+      "description": "Multi sports shoes"
+    },
+    {
+      "id": "19",
+      "name": "Court Master",
+      "price": 3599,
+      "category": "Sports",
+      "brand": "Adidas",
+      "image": "https://tse2.mm.bing.net/th/id/OIP.XrUzc4XgmKd19aZp7pDn2gHaHh?pid=Api&P=0&h=180",
+      "description": "Court sports shoes"
+    },
+    {
+      "id": "20",
+      "name": "Everyday Walk",
+      "price": 2199,
+      "category": "Casual",
+      "brand": "New Balance",
+      "image": "https://tse3.mm.bing.net/th/id/OIP.V3jgEqiJkgOSskb2dSeU7wHaHa",
+      "description": "Daily walking shoes"
+    },
+    {
+      "id": "21",
+      "name": "Flex Run",
+      "price": 3399,
+      "category": "Running",
+      "brand": "Puma",
+      "image": "https://tse2.mm.bing.net/th/id/OIP.hYnHNL-wvF8JbMAMNPfsUwHaFQ",
+      "description": "Flexible runners"
+    },
+    {
+      "id": "22",
+      "name": "Lite Jog",
+      "price": 2799,
+      "category": "Running",
+      "brand": "Reebok",
+      "image": "https://tse4.mm.bing.net/th/id/OIP.i7CqTDZmATgQYe-4nQl5mwHaE8",
+      "description": "Light jogging shoes"
+    },
+    {
+      "id": "23",
+      "name": "Kid Active",
+      "price": 1699,
+      "category": "Kids",
+      "brand": "Puma",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.SoO49lNHexPaR4bkrr482QHaHa",
+      "description": "Active kids shoes"
+    },
+    {
+      "id": "24",
+      "name": "Women Sprint",
+      "price": 3499,
+      "category": "Women",
+      "brand": "Nike",
+      "image": "https://images.prodirectsport.com/ProductImages/Main/281127_Main_Thumb_1372500.jpg",
+      "description": "Women running shoes"
+    },
+    {
+      "id": "25",
+      "name": "Men Racer",
+      "price": 4299,
+      "category": "Men",
+      "brand": "Nike",
+      "image": "https://tse2.mm.bing.net/th/id/OIP.dkNIBHREUcMn0H5fJQivNgHaEK",
+      "description": "High speed racers"
+    }
+  ],
+  "carts": [],
+  "orders": [
+    {
+      "id": "2fa3",
+      "userId": "5bde",
+      "items": [
+        {
+          "id": "2",
+          "name": "Velocity Rider",
+          "price": 3299,
+          "category": "Men",
+          "brand": "Puma",
+          "image": "https://tse1.mm.bing.net/th/id/OIP.JscqX5h0pOswuj7oZL96BwHaHa",
+          "description": "Lightweight men runners",
+          "quantity": 1
+        }
+      ],
+      "total": 3299,
+      "date": "1/13/2026, 4:33:58 PM",
+      "address": {
+        "name": "ajith",
+        "street": "kochi",
+        "city": "kochi",
+        "state": "kochi",
+        "zip": "123456",
+        "phone": "7894561236"
+      }
+    },
+    {
+      "id": "8cf9",
+      "userId": "5bde",
+      "items": [
+        {
+          "id": "4",
+          "name": "Balance Max",
+          "price": 3799,
+          "category": "Men",
+          "brand": "New Balance",
+          "image": "https://tse4.mm.bing.net/th/id/OIP.i7CqTDZmATgQYe-4nQl5mwHaE8",
+          "description": "Comfort running shoes",
+          "quantity": 2
+        },
+        {
+          "id": "3",
+          "name": "Street Pro",
+          "price": 3499,
+          "category": "Men",
+          "brand": "Adidas",
+          "image": "https://tse1.mm.bing.net/th/id/OIP.8bMTX5Ib1xSRF6IWV871sgHaHT",
+          "description": "Street style shoes",
+          "quantity": 1
+        }
+      ],
+      "total": 11097,
+      "date": "1/16/2026, 10:21:54 AM",
+      "address": {
+        "name": "ajith",
+        "street": "kochi",
+        "city": "kochi",
+        "state": "kochi",
+        "zip": "123456",
+        "phone": "9123456643"
+      }
+    },
+    {
+      "id": "bbb6",
+      "userId": "e0f3",
+      "items": [
+        {
+          "id": "4",
+          "name": "Balance Max",
+          "price": 3799,
+          "category": "Men",
+          "brand": "New Balance",
+          "image": "https://tse4.mm.bing.net/th/id/OIP.i7CqTDZmATgQYe-4nQl5mwHaE8",
+          "description": "Comfort running shoes",
+          "quantity": 1
+        }
+      ],
+      "total": 3799,
+      "date": "1/17/2026, 4:37:13 PM",
+      "address": {
+        "name": " dscx",
+        "street": " sfdv",
+        "city": " sv",
+        "state": "  sefdv",
+        "zip": " wefsdcx",
+        "phone": "1234567891"
+      }
+    },
+    {
+      "id": "9c4a",
+      "userId": "5bde",
+      "items": [
+        {
+          "id": "7",
+          "name": "Urban Chic",
+          "price": 3199,
+          "category": "Women",
+          "brand": "Nike",
+          "image": "https://tse4.mm.bing.net/th/id/OIP.TPiKfN6I5puBFqXg7WjSywHaE7?pid=Api&P=0&h=180",
+          "description": "Stylish casual shoes",
+          "quantity": 1
+        },
+        {
+          "id": "4",
+          "name": "Balance Max",
+          "price": 3799,
+          "category": "Men",
+          "brand": "New Balance",
+          "image": "https://tse4.mm.bing.net/th/id/OIP.i7CqTDZmATgQYe-4nQl5mwHaE8",
+          "description": "Comfort running shoes",
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "Velocity Rider",
+          "price": 3299,
+          "category": "Men",
+          "brand": "Puma",
+          "image": "https://tse1.mm.bing.net/th/id/OIP.JscqX5h0pOswuj7oZL96BwHaHa",
+          "description": "Lightweight men runners",
+          "quantity": 3
+        }
+      ],
+      "total": 16895,
+      "date": "1/21/2026, 4:31:21 PM",
+      "address": {
+        "name": "ajith",
+        "street": "kochi",
+        "city": "kochi",
+        "state": "kochi",
+        "zip": "123456",
+        "phone": "7894561236"
+      }
+    },
+    {
+      "id": "8ed9",
+      "userId": "37aa",
+      "items": [
+        {
+          "id": "25",
+          "name": "Men Racer",
+          "price": 4299,
+          "category": "Men",
+          "brand": "Nike",
+          "image": "https://tse2.mm.bing.net/th/id/OIP.dkNIBHREUcMn0H5fJQivNgHaEK",
+          "description": "High speed racers",
+          "quantity": 1
+        },
+        {
+          "id": "24",
+          "name": "Women Sprint",
+          "price": 3499,
+          "category": "Women",
+          "brand": "Nike",
+          "image": "https://images.prodirectsport.com/ProductImages/Main/281127_Main_Thumb_1372500.jpg",
+          "description": "Women running shoes",
+          "quantity": 1
+        },
+        {
+          "id": "17",
+          "name": "Power Sprint",
+          "price": 4599,
+          "category": "Sports",
+          "brand": "Nike",
+          "image": "https://tse1.mm.bing.net/th/id/OIP.JscqX5h0pOswuj7oZL96BwHaHa",
+          "description": "Sports performance shoes",
+          "quantity": 1
+        }
+      ],
+      "total": 12397,
+      "date": "1/21/2026, 4:51:09 PM",
+      "address": {
+        "name": "ajith",
+        "street": "kochi",
+        "city": "kochi",
+        "state": "kochi",
+        "zip": "123456",
+        "phone": "7894561236"
+      }
+    },
+    {
+      "id": "4811",
+      "userId": "37aa",
+      "items": [
+        {
+          "id": "4",
+          "name": "Balance Max",
+          "price": 3799,
+          "category": "Men",
+          "brand": "New Balance",
+          "image": "https://tse4.mm.bing.net/th/id/OIP.i7CqTDZmATgQYe-4nQl5mwHaE8",
+          "description": "Comfort running shoes",
+          "quantity": 1
+        }
+      ],
+      "total": 3799,
+      "date": "1/21/2026, 4:51:54 PM",
+      "address": {
+        "name": "ajith",
+        "street": "kochi",
+        "city": "kochi",
+        "state": "kochi",
+        "zip": "123456",
+        "phone": "7894561236"
+      }
+    }
+  ]
+}
